@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/Shristi_Portfolio/static/css/main.3e9e2d6b.css",
+    "main.js": "/Shristi_Portfolio/static/js/main.699d5126.js",
+    "static/media/shristi.jpg": "/Shristi_Portfolio/static/media/shristi.bb6576c325914c54d691.jpg",
+    "static/media/shristi2.jpg": "/Shristi_Portfolio/static/media/shristi2.3d61b8546305514a78cf.jpg",
+    "static/media/project2.webp": "/Shristi_Portfolio/static/media/project2.fc906070e9796abe3650.webp",
+    "static/media/project3.webp": "/Shristi_Portfolio/static/media/project3.b094b696f75369270c95.webp",
+    "static/media/project1.webp": "/Shristi_Portfolio/static/media/project1.f2c54a35bc5d07af37ea.webp",
+    "static/media/woman1.png": "/Shristi_Portfolio/static/media/woman1.bf207e1501b3e3a89339.png",
+    "static/media/woman2.png": "/Shristi_Portfolio/static/media/woman2.1badb7321889e9b9ceaf.png",
+    "static/media/man.png": "/Shristi_Portfolio/static/media/man.58008a565ab6f0db4d93.png",
+    "static/media/Example-Cv.pdf": "/Shristi_Portfolio/static/media/Example-Cv.e83747cf513e0b21a7f1.pdf",
+    "index.html": "/Shristi_Portfolio/index.html",
+    "main.3e9e2d6b.css.map": "/Shristi_Portfolio/static/css/main.3e9e2d6b.css.map",
+    "main.699d5126.js.map": "/Shristi_Portfolio/static/js/main.699d5126.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3e9e2d6b.css",
+    "static/js/main.699d5126.js"
+  ]
+}
